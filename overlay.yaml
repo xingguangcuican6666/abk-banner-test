@@ -1,0 +1,10 @@
+version: 2
+workflow: banner.yml
+steps:
+  - id: preview
+    title: 工作区横幅测试
+    icon: shield
+    components:
+      - type: notice
+        title: 查看页面顶部的非官方仓库警告
+        description: 无需提交构建。即使手动运行，工作流也只会打印一条测试消息。
